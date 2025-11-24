@@ -1,0 +1,180 @@
+/*Estilos para el fondo*/
+#portada {
+  background: conic-gradient(at 0% 30%, rgb(75, 7, 163) 10%, rgb(18, 108, 186) 30%, #01080f 50%);
+  background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/*Estilos para la portada*/
+.container_list {
+  padding: 40px 30px; 
+   
+}
+
+
+.list {
+  list-style-type: none; 
+  padding: 0; 
+  margin: 0; 
+  display: flex; 
+  justify-content: center;
+}
+
+.list_links {
+  margin-right: 20px; 
+}
+
+.links {
+  text-decoration: none; 
+  color: #ffffff; 
+  font-family: 'Georgia', serif; 
+  font-size: 20px; 
+}
+
+.links:hover {
+  color: #007bff; 
+}
+
+.icono{
+  width: 250px; /* Ajusta el tamaño a tu preferencia */
+  height: auto; /* Mantiene la proporción de la imagen */
+  position: absolute;
+  top: 10px;  /* Separación desde la parte superior de la página */
+  left: 10px; 
+  border-radius: 15px;
+}
+
+
+/* Estilos para el contenedor de las tarjetas */
+#cardsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px;
+  max-width: 1000px;
+  margin: 200px auto;
+  
+  border-radius: 8px;
+  
+}
+
+/* Estilos para cada tarjeta */
+.card {
+  background-color: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 15px; /* Espaciado interno */
+}
+
+/* Efecto hover en tarjetas */
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para la imagen en la tarjeta */
+.cardImg {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* Estilos para el título de la película */
+.card h1 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #333;
+  text-align: center;
+}
+
+/* Estilos para los otros elementos de información */
+.card h2, .card h3, .card h4, .card h5 {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #555;
+  text-align: center;
+}
+
+/* Estilo individual para h5 (calificación) */
+.card h5 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ff9900; /* Calificación destacada con color */
+}
+
+/* Estilos para el botón */
+.card button {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  color: white;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+/* Efecto hover en el botón */
+.card button:hover {
+  background-color: #0056b3;
+}
+
+/* Alineación y espaciado del contenido */
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.texto-clasico {
+  max-width: 800px; /* Limita el ancho del bloque para que no ocupe toda la página */
+  margin: 40px auto; /* Centra el bloque horizontalmente y añade margen superior/inferior */
+  background-color: #f4f4f9; /* Fondo claro para dar contraste suave */
+  padding: 20px 30px; /* Espaciado interno */
+  
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para dar profundidad */
+  font-family: 'Georgia', serif; /* Fuente clásica y elegante */
+  color: #333; /* Texto en gris oscuro para mejor legibilidad */
+  line-height: 1.8; /* Espaciado entre líneas para mejorar la lectura */
+}
+
+.texto-clasico h2 {
+  font-size: 2rem; /* Tamaño más grande para destacar */
+  text-align: center; /* Centramos el título */
+  color: #3b3b99; /* Color ligeramente más llamativo para el título */
+  margin-bottom: 20px; /* Espacio debajo del título */
+}
+
+.texto-clasico p {
+  font-size: 1.1rem; /* Tamaño de texto ligeramente mayor para mejorar la legibilidad */
+  margin-bottom: 15px; /* Espaciado entre párrafos */
+  text-align: justify; /* Justificado para alineación elegante */
+}
+
+.Link-de-Wikipedia {
+  font-size: 1rem; /* Texto del ítem de lista ligeramente más pequeño */
+  margin-top: 20px; /* Espacio superior para separarlo del texto */
+  color: #555; /* Color suave para el texto */
+}
+
+.texto-clasico a {
+  color: #0073e6; /* Color de enlace más llamativo */
+  text-decoration: none; /* Sin subrayado */
+  font-weight: bold; /* Negrita para destacar */
+}
+
+
+
+

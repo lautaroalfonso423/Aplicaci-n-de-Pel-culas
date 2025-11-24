@@ -1,0 +1,136 @@
+< !DOCTYPE html >
+    <html lang="en">
+        <head >
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Proyecto M2</title>
+            <link href="styles/reset.css" rel="stylesheet" />
+            <link href="styles/styles.css" rel="stylesheet" />
+
+            <meta name="description" content="Proyecto evaluativo M2 de la carrera de programacion, FullStack."></meta>
+
+            <link rel="icon" type="image/png" href="/imagen/js.png" />
+
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+                rel="stylesheet"
+                integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+                crossorigin="anonymous" />
+
+            <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+                integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+                crossorigin="anonymous"></script>
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+                integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+                crossorigin="anonymous"></script>
+
+
+        </head>
+
+        <body id="portada">
+
+            <header class="container_list">
+                <ul class="list">
+                    <li class="list_links"><a class="links" href="/index.html">Home</a></li>
+                    <li class="list_links"><a class="links" href="/history.html">History of Cinema</a></li>
+                    <li class="list_links"><a class="links" href="/movies.html">Movies</a></li>
+                    <li class="list_links"><a class="links" href="/form.html">Create Movies</a></li>
+                    <img src="./imagen/img5.jpg" alt="Icono" class="icono"></img>
+                </ul>
+            </header>
+
+
+            <main>
+
+                <div class="d-flex justify-content-center align-items-center vh-100 mt-5 ">
+                    <form class="p-4 border rounded bg-light" style="width: 700px;">
+                        <div class="mb-3">
+                            <label for="title" class="form-label">Title</label>
+                            <input type="text" class="form-control" id="title" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="year" class="form-label">Year</label>
+                            <input type="number" class="form-control" id="year" min="1920" max="2024" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="director" class="form-label">Director</label>
+                            <input type="text" class="form-control" id="director" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Duration</label>
+                            <div class="d-flex">
+                                <input type="number" class="form-control me-2" id="durationH" min="0" max="4" required placeholder="Horas" />
+                                <input type="number" class="form-control" id="durationM" min="0" max="60" required placeholder="Minutos" />
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Genre</label>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="accion" />
+                                <label class="form-check-label" >Accion</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="cienciaFiccion" />
+                                <label class="form-check-label" >Ciencia Ficcion</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="drama" />
+                                <label class="form-check-label">Drama</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="comedia" />
+                                <label class="form-check-label">Comedia</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="romance" />
+                                <label class="form-check-label">Romance</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="terror" />
+                                <label class="form-check-label">Terror</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="suspenso" />
+                                <label class="form-check-label">Suspenso</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="animacion" />
+                                <label class="form-check-label">Animacion</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="fantacia" />
+                                <label class="form-check-label">Fantacia</label>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" value="aventura" />
+                                <label class="form-check-label">Aventura</label>
+                            </div>
+
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="rate" class="form-label">Rate</label>
+                            <input type="number" step="0.1" class="form-control" id="rate" min="0" max="10" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="poster" class="form-label">Poster</label>
+                            <input type="url" class="form-control" id="poster" required />
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 mb-2">Create Movie</button>
+                        <button type="button" class="btn btn-secondary w-100" id="clearForm">Limpiar Formulario</button>
+                    </form>
+                </div>
+
+
+
+            </main>
+
+            <script src="./public/form.bundle.js"></script>
+        </body>
+    </html>
